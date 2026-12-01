@@ -8,15 +8,15 @@ use ErnestDefoe\Courier\Reply\ReplyGrant;
 use ErnestDefoe\Courier\Tests\integration\FakeRelay;
 use Flarum\Discussion\Discussion;
 use Flarum\Locale\LocaleManager;
-use GuzzleHttp\Exception\ConnectException;
-use Illuminate\Contracts\Cache\Repository as CacheRepository;
-use GuzzleHttp\Psr7\Request;
 use Flarum\Mentions\Notification\UserMentionedBlueprint;
 use Flarum\Notification\NotificationSyncer;
 use Flarum\Post\Post;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;
 use Flarum\User\User;
+use GuzzleHttp\Exception\ConnectException;
+use GuzzleHttp\Psr7\Request;
+use Illuminate\Contracts\Cache\Repository as CacheRepository;
 use PHPUnit\Framework\Attributes\Test;
 
 /**
