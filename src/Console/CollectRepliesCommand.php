@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Courier\Console;
+namespace ErnestDefoe\Courier\Console;
 
-use Ernestdefoe\Courier\Relay\RelayClient;
-use Ernestdefoe\Courier\Reply\CollectedReply;
-use Ernestdefoe\Courier\Reply\ReplyGrant;
+use ErnestDefoe\Courier\Relay\RelayClient;
+use ErnestDefoe\Courier\Reply\CollectedReply;
+use ErnestDefoe\Courier\Reply\ReplyGrant;
 use Flarum\Api\JsonApi;
 use Flarum\Api\Resource\PostResource;
 use Flarum\Console\AbstractCommand;

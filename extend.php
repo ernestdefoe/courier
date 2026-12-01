@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Courier;
+namespace ErnestDefoe\Courier;
 
-use Ernestdefoe\Courier\Console\CollectRepliesCommand;
-use Ernestdefoe\Courier\Notification\CourierDriver;
+use ErnestDefoe\Courier\Console\CollectRepliesCommand;
+use ErnestDefoe\Courier\Notification\CourierDriver;
 use Flarum\Extend;
 
 return [

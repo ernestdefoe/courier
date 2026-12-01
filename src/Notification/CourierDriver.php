@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Courier\Notification;
+namespace ErnestDefoe\Courier\Notification;
 
-use Ernestdefoe\Courier\Job\RelayNotificationJob;
-use Ernestdefoe\Courier\Relay\RelayClient;
-use Ernestdefoe\Courier\Reply\ReplyGrant;
+use ErnestDefoe\Courier\Job\RelayNotificationJob;
+use ErnestDefoe\Courier\Relay\RelayClient;
+use ErnestDefoe\Courier\Reply\ReplyGrant;
 use Flarum\Notification\Blueprint\BlueprintInterface;
 use Flarum\Notification\Driver\EmailNotificationDriver;
 use Flarum\Notification\Driver\NotificationDriverInterface;

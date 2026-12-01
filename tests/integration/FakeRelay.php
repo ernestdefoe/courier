@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Courier\Tests\integration;
+namespace ErnestDefoe\Courier\Tests\integration;
 
-use Ernestdefoe\Courier\Relay\RelayClient;
+use ErnestDefoe\Courier\Relay\RelayClient;
 use Flarum\Extend\ExtenderInterface;
 use Flarum\Extension\Extension;
 use Flarum\Foundation\Config;

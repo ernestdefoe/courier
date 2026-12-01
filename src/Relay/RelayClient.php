@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Courier\Relay;
+namespace ErnestDefoe\Courier\Relay;
 
 use Flarum\Foundation\Config;
 use Flarum\Settings\SettingsRepositoryInterface;

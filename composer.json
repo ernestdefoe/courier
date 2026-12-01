@@ -28,12 +28,13 @@
     ],
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Courier\\": "src/"
-        }
+            "ErnestDefoe\\Courier\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Courier\\Tests\\": "tests/"
+            "ErnestDefoe\\Courier\\Tests\\": "tests/"
         }
     },
     "extra": {

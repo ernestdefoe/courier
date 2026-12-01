@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Courier\Tests\integration\api;
+namespace ErnestDefoe\Courier\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Courier\Relay\RelayClient;
-use Ernestdefoe\Courier\Reply\ReplyGrant;
-use Ernestdefoe\Courier\Tests\integration\FakeRelay;
+use ErnestDefoe\Courier\Relay\RelayClient;
+use ErnestDefoe\Courier\Reply\ReplyGrant;
+use ErnestDefoe\Courier\Tests\integration\FakeRelay;
 use Flarum\Discussion\Discussion;
 use Flarum\Locale\LocaleManager;
 use GuzzleHttp\Exception\ConnectException;

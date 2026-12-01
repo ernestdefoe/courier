@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Courier\Job;
+namespace ErnestDefoe\Courier\Job;
 
-use Ernestdefoe\Courier\Notification\RelayMailer;
+use ErnestDefoe\Courier\Notification\RelayMailer;
 use Flarum\Notification\Blueprint\BlueprintInterface;
 use Flarum\Notification\MailableInterface;
 use Flarum\Notification\NotificationMailer;

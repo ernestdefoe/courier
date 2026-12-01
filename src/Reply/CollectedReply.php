@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Courier\Reply;
+namespace ErnestDefoe\Courier\Reply;
 
 use Carbon\Carbon;
 use Flarum\Database\AbstractModel;

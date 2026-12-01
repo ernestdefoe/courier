@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Courier\Notification;
+namespace ErnestDefoe\Courier\Notification;
 
-use Ernestdefoe\Courier\Relay\RelayClient;
+use ErnestDefoe\Courier\Relay\RelayClient;
 use Flarum\Http\UrlGenerator;
 use Flarum\Locale\TranslatorInterface;
 use Flarum\Notification\Blueprint\BlueprintInterface;
